@@ -42,6 +42,3 @@ The project helps reveal trends in the film industry:
 - how genres have changed over time  
 - which actors appear most frequently  
 - how the number of movies is distributed by year  
-
-## 🧠 Author
-Educational data analysis project
